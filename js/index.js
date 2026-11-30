@@ -65,4 +65,19 @@ messageForm.addEventListener("submit", function(event) {
     messageForm.reset();
 });
 
+//fetch & JSON fu""nctionality
+const projectSection = document.getElementById("projects");
+const projectList = projectSection.querySelector("ul");
 
+fetch("https://api.github.com/users/yungrovo/repos")
+    .then(response => response.json())
+    .then(repositories => {
+        for(let i=0; i<repositories.length; i++) {
+            const project = document.createElement("li");
+            project.textContent = repositories[i].name;
+            console.log(repositories[i].name);
+            projectList.appendChild(project);
+        }
+        console.log(repositories);
+    })
+    .catch(error => console.error("Error:", error));
