@@ -107,13 +107,14 @@ section > * {
     list-style: none;
 }
 
-/*add rounded background to each skills li*/
+/*add rounded background to each skills li
+use span?
 #skills li {
     background-color: rgb(107, 102, 255);
     color: white;
     border-radius: 10px;
 }
-
+*/
 #connect ul {
     display: flex;
     gap: 16px;
