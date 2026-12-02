@@ -78,8 +78,7 @@ fetch("https://api.github.com/users/yungrovo/repos")
             
             //project.textContent = repositories[i].name;
             project.innerHTML = `<a href="${repoURL}${repositories[i].name}">${repositories[i].name}</a>`;
-            
-            console.log(repositories[i].name);
+
             projectList.appendChild(project);
         }
         //console.log(repositories);
