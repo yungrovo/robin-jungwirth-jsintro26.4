@@ -115,7 +115,7 @@ section > * {
     padding: 7px;
 }
 
-#projects li {
+#projects li a {
     background-color: rgb(157, 68, 219);
     color: white;
     border-radius: 10px;
