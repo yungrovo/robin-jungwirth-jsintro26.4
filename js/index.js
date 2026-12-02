@@ -81,6 +81,6 @@ fetch("https://api.github.com/users/yungrovo/repos")
 
             projectList.appendChild(project);
         }
-        //console.log(repositories);
+        console.log(repositories);
     })
     .catch(error => console.error("Error:", error));
