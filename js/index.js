@@ -77,6 +77,7 @@ fetch("https://api.github.com/users/yungrovo/repos")
             const project = document.createElement("li");
             
             //project.textContent = repositories[i].name;
+            /*  using textContent for the name and building the anchor with createElement/href property assignment would be a slightly safer pattern going forward*/ 
             project.innerHTML = `<a href="${repoURL}${repositories[i].name}">${repositories[i].name}</a>`;
 
             projectList.appendChild(project);
