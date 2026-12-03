@@ -99,7 +99,7 @@ section > * {
     align-items: center;
 }
 
-#skills ul {
+#skills ul, #projects ul {
     display: flex;
     flex-wrap: wrap;
     justify-content: left;
@@ -112,6 +112,14 @@ section > * {
     background-color: rgb(107, 102, 255);
     color: white;
     border-radius: 10px;
+    padding: 7px;
+}
+
+#projects li a {
+    background-color: rgb(157, 68, 219);
+    color: white;
+    border-radius: 10px;
+    padding: 7px;
 }
 
 #connect ul {
