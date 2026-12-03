@@ -24,7 +24,7 @@ header {
     border-radius: 10px;
 }
 
-/*contains contents above nav bar (name and tagline*/
+/*contains contents above nav bar (name and tagline)*/
 #upper-header {
     display: flex;
     align-items: center;
