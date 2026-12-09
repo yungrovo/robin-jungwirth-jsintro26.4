@@ -12,6 +12,7 @@ function fetchBreed() {
     display.innerHTML = "";
 
     //get a random breed ID number from 1-631
+    //change 631 to length of breeds array??
     function getRandomBreedID() {
         return Math.floor(Math.random() * 631) + 1;
     }
@@ -63,7 +64,8 @@ function fetchImage() {
     })
     .then(result => {
         display.innerHTML = 
-        `<img class='dog-photo' src='${result[0].url}' alt='A(n) ${result[0].breeds[0].name} dog'>
+        `<img class='dog-photo' src='${result[0].url}' id='random-photo'
+            alt='A(n) ${result[0].breeds[0].name} dog'>
         <p>Breed: ${result[0].breeds[0].name}</p>`;
         //console.log("result url:" + result[0].url);
         //console.log("result breed name: " + result[0].breeds[0].name);
@@ -77,3 +79,14 @@ document.getElementById("btn-breed")
 
 document.getElementById("btn-image")
 .addEventListener("click", fetchImage);
+
+//create footer
+let footer = document.createElement("footer");
+let today = new Date();
+let thisYear = today.getFullYear();
+let copyright = document.createElement("p");
+
+copyright.innerHTML = "&copy; Robin Jungwirth " + thisYear;
+
+document.body.append(footer);
+footer.append(copyright);
