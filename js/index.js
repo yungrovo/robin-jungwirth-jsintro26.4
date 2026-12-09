@@ -65,7 +65,7 @@ messageForm.addEventListener("submit", function(event) {
     messageForm.reset();
 });
 
-//fetch & JSON functionality
+//fetch & JSON functionality for projects
 const projectSection = document.getElementById("projects");
 const projectList = projectSection.querySelector("ul");
 const repoURL = "https://github.com/yungrovo/";

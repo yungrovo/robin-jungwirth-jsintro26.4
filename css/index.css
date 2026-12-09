@@ -22,25 +22,6 @@ header {
     border-radius: 10px;
 }
 
-#name {
-    font-size: 30px;
-    text-decoration: none;
-    color: rgb(229, 255, 229);
-}
-
-a {
-    color: #078488;
-    text-decoration: none;
-}
-
-/*nav ul{
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    padding: 0px 100px 0px 100px;
-    justify-content: space-around;
-}*/
-
 nav {
     display: flex;
     align-items: center;
@@ -58,12 +39,29 @@ nav {
     gap: 20px;
 }
 
+#logo-tagline {
+    display: flex;
+    gap: 10px;
+}
+
 .nav-link {
     color:rgb(229, 255, 229);
-    /*flex: 1 1 10px;*/
-    /*text-align: center;*/
     text-decoration: none;
-    /*margin-left: 10px;*/
+}
+
+#logo-tagline h1 {
+    margin: 0;
+}
+
+#name {
+    font-size: 30px;
+    text-decoration: none;
+    color: rgb(229, 255, 229);
+}
+
+a {
+    color: #078488;
+    text-decoration: none;
 }
 
 section {
@@ -141,7 +139,7 @@ form {
     max-width: 800px;
 } 
 
-/*leave message section; put user name and email input side by side*/
+/*leave_message section: put user name and email input side by side*/
 .users-name-email {
     display: flex;
     flex-wrap: wrap;

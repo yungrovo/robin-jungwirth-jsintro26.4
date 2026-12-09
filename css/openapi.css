@@ -1,7 +1,7 @@
 /*You may also link your portfolio's existing CSS file if you want to reuse some styles.*/
 
 main, body > p {
-    padding: 0px 50px;
+    padding: 0px 200px 0px 50px;
 }
 
 .dog-photo {
