@@ -6,7 +6,7 @@ body {
     background-color: rgb(229, 255, 229);
     color: rgb(1, 63, 1);
     font-family:Verdana, Geneva, Tahoma, sans-serif;
-    font-size: 18px;
+    font-size: 14px;
 }
 
 .modak-regular {
@@ -16,24 +16,14 @@ body {
 }
 
 header {
-    padding: 20px 0px 0px 0px;
-    height: 150px;
+    padding: 1em 1em;
     background-color: rgb(1, 63, 1);
     color: rgb(229, 255, 229);
-    align-content: center;
     border-radius: 10px;
 }
 
-/*contains contents above nav bar (name and tagline)*/
-#upper-header {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 20px;
-}
-
 #name {
-    font-size: 45px;
+    font-size: 30px;
     text-decoration: none;
     color: rgb(229, 255, 229);
 }
@@ -43,19 +33,37 @@ a {
     text-decoration: none;
 }
 
-nav ul{
+/*nav ul{
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
     padding: 0px 100px 0px 100px;
     justify-content: space-around;
+}*/
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
 }
 
-nav a {
+.nav-menu {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-link {
     color:rgb(229, 255, 229);
-    flex: 1 1 10px;
+    /*flex: 1 1 10px;*/
     /*text-align: center;*/
     text-decoration: none;
+    /*margin-left: 10px;*/
 }
 
 section {
@@ -65,7 +73,7 @@ section {
 
 
 h2 {
-    font-size: 24px;
+    font-size: 20px;
     color:rgb(229, 255, 229);
     font-weight: normal;
     background-color: rgb(1, 63, 1);
@@ -173,6 +181,7 @@ button {
     color: white;
     border-radius: 10px;
     padding: 10px 10px 10px 10px;
+    cursor: pointer;
 }
 
 #messages li {
@@ -183,14 +192,15 @@ button {
 }
 
 .remove-button {
-    font-size: 60%;
-    padding: .5rem;
-    height: 1.7rem;
+    font-size: 70%;
+    padding: .3rem;
+    height: 1.4rem;
     line-height: 0; /*centers text inside button*/
 }
 
 footer {
     font-size: 80%;
+    padding: 0px 50px;
 }
 
 /*media queries*/

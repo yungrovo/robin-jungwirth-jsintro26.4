@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dog Discovery_Robin Jungwirth</title>
+    
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/openapi.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Modak&display=swap');
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo-tagline">
+                <a class="modak-regular" id="name" href="index.html">Robin Jungwirth</a>
+                <sup>chirp chirp</sup>
+            </div>
+            <ul class="nav-menu">
+                <li>
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li>
+                    <button class="nav-link" id="btn-breed" type="button">Random Breed</button>
+                </li>                       
+                <li>
+                    <button class="nav-link" id="btn-image" type="button">Random Dog Photo</button>
+                </li>
+            </ul>               
+        </nav>
+    </header>
+    <main id="display">
+        <p>Click "Random Breed" to get information about one of 631 dog breeds.
+        <br>Click "Random Dog Photo" for (you guessed it) a random dog photo.</p>
+    </main>
+    <p><small>The data and photos are thanks to 
+        <a href="https://www.thedogapi.com/en">TheDogAPI.</small></a>
+    </p>
+    <script src="js/openapi.js"></script>
+</body>
+</html>
