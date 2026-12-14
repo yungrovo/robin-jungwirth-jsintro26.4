@@ -1,18 +1,16 @@
-//do not forget error handling & catch!!
+//only keeping this free API key here until I learn how to store it elsewhere!
 const API_KEY = "live_IP59DLoDZxP1YeqoaZO3ILggPz0nIHRzJNMKCfwjMmxgf0OozfiIU7mM5QzxgKeh";
 let url = "https://api.thedogapi.com/v1/";
 
 const display = document.getElementById("display");
 
-//breed info
-/* name, image.url, weight.metric(+kg), 
-height.metric(+cm), description, temperament */
+//breed info endpoint
 function fetchBreed() {
-    
+        
+    //clear data/previously-displayed HTML
     display.innerHTML = "";
 
     //get a random breed ID number from 1-631
-    //change 631 to length of breeds array??
     function getRandomBreedID() {
         return Math.floor(Math.random() * 631) + 1;
     }
@@ -39,14 +37,13 @@ function fetchBreed() {
         <p><strong>Weight:</strong> ${result.weight.metric} kg</p>
         <p><strong>Temperament:</strong> ${result.temperament}</p>
         <img class='dog-photo' src='${result.image.url}' alt='A(n) ${result.name} dog'>`;
-        //console.log(result);
     })
     .catch(error => console.log(error));
 }
 
+//random image endpoint
 function fetchImage() {
-    
-    //clear data/previously-displayed HTML
+
     display.innerHTML = "";
     
     //get a random image of a dog (has_breeds includes breed info in result)
@@ -67,26 +64,23 @@ function fetchImage() {
         `<img class='dog-photo' src='${result[0].url}' id='random-photo'
             alt='A(n) ${result[0].breeds[0].name} dog'>
         <p>Breed: ${result[0].breeds[0].name}</p>`;
-        //console.log("result url:" + result[0].url);
-        //console.log("result breed name: " + result[0].breeds[0].name);
     })
     .catch(error => console.log(error));
 }
 
-//btn-breed, btn-image
+//connect fetch calls to buttons
 document.getElementById("btn-breed")
 .addEventListener("click", fetchBreed);
 
 document.getElementById("btn-image")
 .addEventListener("click", fetchImage);
 
-//create footer
-let footer = document.createElement("footer");
+//add copyright to footer
+let footer = document.querySelector("footer");
 let today = new Date();
 let thisYear = today.getFullYear();
 let copyright = document.createElement("p");
 
-copyright.innerHTML = "&copy; Robin Jungwirth " + thisYear;
+copyright.innerHTML = "&copy; " + thisYear + " Robin Jungwirth";
 
-document.body.append(footer);
 footer.append(copyright);
